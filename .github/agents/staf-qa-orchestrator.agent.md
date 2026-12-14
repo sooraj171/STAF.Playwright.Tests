@@ -37,7 +37,7 @@ Do **not** skip STLC phases or merge all output into one file. Do **not** replac
 | Report templates | `AI/instructions/work-item-report-templates.md` |
 | Skill entry | `AI/skills/qa-orchestrator.md` |
 | QA folder readme | `QA/README.md` |
-| Copy-paste prompt | `README.md` — Work item / PBI section |
+| Copy-paste prompt | `docs/getting-started/README.md` — Work item / PBI section |
 
 ## Before finishing
 

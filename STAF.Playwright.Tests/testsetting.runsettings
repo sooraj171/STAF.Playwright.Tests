@@ -9,8 +9,8 @@
     <Parameter name="ApiTimeout" value="30" />
     <Parameter name="Browser" value="Chrome" />
     <Parameter name="Headless" value="true" />
-    <Parameter name="Username" value="testuser" />
-    <Parameter name="Password" value="password123" />
+    <Parameter name="Username" value="john" />
+    <Parameter name="Password" value="demo" />
     <Parameter name="Environment" value="QA" />
     <!-- STAF 3.0 browser-state / login (disabled for sample smoke runs) -->
     <Parameter name="BrowserStateEnabled" value="false" />
@@ -19,7 +19,7 @@
     <Parameter name="IncognitoMode" value="false" />
     <Parameter name="SmartSessionRefresh" value="true" />
     <Parameter name="ForceLoginRefresh" value="false" />
-    <Parameter name="LoginUrl" value="" />
+    <Parameter name="LoginUrl" value="https://parabank.parasoft.com/parabank/index.htm" />
     <Parameter name="LoginUsernameSelector" value="#username" />
     <Parameter name="LoginPasswordSelector" value="#password" />
     <Parameter name="LoginSubmitSelector" value="button[type=submit]" />

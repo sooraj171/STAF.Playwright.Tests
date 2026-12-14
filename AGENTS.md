@@ -20,6 +20,7 @@ C# / MSTest UI, API, contract, and Excel automation on **[STAF.Playwright](https
 |--------|------|
 | `STAF.Playwright.Tests/Pages/` | Locators + UI flows (`*Page`, inherits `BasePage`) |
 | `STAF.Playwright.Tests/Tests/` | `[TestMethod]` UI, API, contract tests |
+| `STAF.Playwright.Tests/Tests/Draft/` | Draft UI tests from an Azure DevOps or Jira test case; leave them here until accepted |
 | `STAF.Playwright.Tests/Tests/Excel/` | ExcelDriver samples |
 | `STAF.Playwright.Tests/OpenAPI/` | OpenAPI specs for contract tests |
 
@@ -64,8 +65,8 @@ Pick an agent from the Copilot agent picker (VS 2026 18.4+) or type `@staf-ui-au
 
 Documentation: [README.md](README.md) · Quick start: [AI/instructions/QUICK_START.md](AI/instructions/QUICK_START.md)
 
-MCP servers: `MCPAgent/PlaywrightCSharpMcp.exe` and `MCPAgent/AzureDevOps/` — see [README.md — Using MCP servers](README.md#using-mcp-servers).
+MCP servers: `MCPAgent/PlaywrightCSharpMcp.exe` and `MCPAgent/AzureDevOps/` — see [docs/getting-started — Using MCP servers](docs/getting-started/README.md#using-mcp-servers).
 
 ## Prompt shortcuts
 
-Copy-paste prompts and `@` attach bundles: [README.md — AI-assisted automation](README.md#ai-assisted-automation-copy-paste-prompts).
+Copy-paste prompts and `@` attach bundles: [docs/getting-started — AI-assisted automation](docs/getting-started/README.md#ai-assisted-automation-copy-paste-prompts). Draft UI tests from a work item: [docs/test-cases](docs/test-cases/README.md).

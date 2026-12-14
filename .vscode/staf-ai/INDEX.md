@@ -30,6 +30,7 @@
 | `AI/skills/reporting.md` | `ReportResult` / `ReportResultAPI`, HTML reports |
 | `AI/skills/framework-rules.md` | Layout, naming, atomic tests, parallel safety |
 | `AI/skills/qa-orchestrator.md` | PBI/User Story orchestration, phase reports, MCP fetch |
+| `AI/skills/ado-testcase.md` | Azure DevOps or Jira test case → draft UI test in `Tests/Draft/` |
 
 ## Cursor ↔ VS Code ↔ Visual Studio parity
 
@@ -47,4 +48,4 @@
 | [.github/copilot-instructions.md](../../.github/copilot-instructions.md) | Copilot quick rules + workflows |
 | [.cursor/cursor.rules](../../.cursor/cursor.rules) | Cursor global consistency rules |
 
-**Copy-paste prompts and editor-specific steps:** [README.md — AI-assisted automation](../../README.md#ai-assisted-automation-copy-paste-prompts) (repository root).
+**Copy-paste prompts and editor-specific steps:** [docs/getting-started — AI-assisted automation](../../docs/getting-started/README.md#ai-assisted-automation-copy-paste-prompts).
