@@ -22,6 +22,7 @@ description: >-
 | New API test | `Tests/ApiTests.cs` + `AI/skills/api-testing.md` |
 | Contract test | `Tests/ContractTests.cs` + `AI/skills/framework-rules.md` |
 | Work item / PBI QA | `AI/instructions/qa-orchestrator-lifecycle.md` + `AI/skills/qa-orchestrator.md` |
+| Azure DevOps or Jira test case → draft UI test | `AI/skills/ado-testcase.md` + `Pages/GooglePage.cs` + `Tests/Test1.cs` |
 | Framework depth (output format, parallel) | `AI/instructions/generation-rules.md` |
 | Failure analysis | `AI/instructions/debugging-rules.md` + skill for failed layer |
 | Full persona | `AI/instructions/system-prompt.md` (one file only) |

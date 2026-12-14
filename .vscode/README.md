@@ -28,4 +28,4 @@ Configured in [.vscode/mcp.json](mcp.json):
 | **playwrightCsharp** | `MCPAgent/PlaywrightCSharpMcp.exe` | Browser / codegen — no credentials |
 | **azure-devops** | `MCPAgent/AzureDevOps/AzureDevOps.Mcp.Server.exe` | Prompts for org + PAT; set `ado_mcp_project` / `ado_mcp_team` in `mcp.json` |
 
-Full setup (PAT scopes, auth modes, verification): [README.md — Using MCP servers](../README.md#using-mcp-servers).
+Full setup (PAT scopes, auth modes, verification): [docs/getting-started — Using MCP servers](../docs/getting-started/README.md#using-mcp-servers).

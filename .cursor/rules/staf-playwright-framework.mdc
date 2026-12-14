@@ -58,12 +58,14 @@ alwaysApply: true
 - Test methods should follow **AAA (Arrange–Act–Assert)** and clearly describe the scenario in their names.
 - Avoid `Thread.Sleep` or arbitrary `Task.Delay`; always rely on framework waits such as `WaitForElementVisibleAsync`.
 - Do not duplicate existing page methods; **reuse and extend** existing abstractions where possible.
-- Keep tests and pages in the existing folder structure (`Tests/`, `Pages/`, `Tests/Excel/`, `OpenAPI/`) to match the sample project style.
+- Keep tests and pages in the existing folder structure (`Tests/`, `Pages/`, `Tests/Excel/`, `Tests/Draft/`, `OpenAPI/`) to match the sample project style. Drafts generated from an Azure DevOps or Jira test case stay in `Tests/Draft/` until the user moves them.
 
 ## 5. Extended playbook (`AI/`)
 
 For enterprise-style guidance (skills per layer, generation output format, debugging), see **`AI/instructions/`** and **`AI/skills/`** in this repository. That folder is the **only** full copy of those rules. **Cursor** project skills under **`.cursor/skills/`** are stubs pointing at the same files; **VS Code** users can use **`.vscode/staf-ai/INDEX.md`** to open or attach the same paths in Copilot Chat.
 
 For **work-item / PBI–driven** end-to-end QA (fetch → analysis → design → cases → code review → execution strategy → markdown reports), use **`AI/instructions/qa-orchestrator-lifecycle.md`**, **`AI/skills/qa-orchestrator.md`**, and the Cursor skill **`staf-qa-orchestrator`** (outputs under **`QA/work-items/`**).
+
+For **one Azure DevOps or Jira test case → a draft UI test**, use **`AI/skills/ado-testcase.md`** and the Cursor skill **`staf-ado-testcase`**. Leave the test in **`Tests/Draft/`**.
 
 Cross-tool AI entry: **`AGENTS.md`**. Cursor skill index: **`.cursor/skills/MASTER.md`**. VS Code handbook index: **`.vscode/staf-ai/INDEX.md`**. Visual Studio custom agents: **`.github/agents/*.agent.md`**.

@@ -24,6 +24,7 @@ Skills live in `.cursor/skills/`. Cursor discovers them from each `SKILL.md` `de
 | `staf-test-data` | Runsettings, `testdata.json` |
 | `staf-db-testing` | DB validation |
 | `staf-qa-orchestrator` | PBI / work-item STLC |
+| `staf-ado-testcase` | Azure DevOps or Jira test case → draft UI test (`Tests/Draft/`) |
 | `staf-ai-instructions` | Generation + debugging playbook |
 | `staf-ai-context` | Choosing which files to attach (`@`) |
 
@@ -53,7 +54,7 @@ Pick from Copilot agent picker (VS 2026 18.4+) or `@staf-ui-automation`, `@staf-
 
 1. Restart editor after clone.
 2. Confirm **playwright-csharp** / **playwrightCsharp** in the MCP panel (`.cursor/mcp.json`, `.vscode/mcp.json`, or `.mcp.json` for VS).
-3. For work-item fetch, configure **azure-devops** with org, project, team, and PAT (`ADO_MCP_AUTH_TOKEN`). See [README.md — Using MCP servers](../../README.md#using-mcp-servers).
+3. For work-item fetch, configure **azure-devops** with org, project, team, and PAT (`ADO_MCP_AUTH_TOKEN`). See [docs/getting-started — Using MCP servers](../../docs/getting-started/README.md#using-mcp-servers).
 4. Combine MCP with instructions: *"Use playwright tools to inspect the page, then generate a BaseTest test using GooglePage pattern."*
 
 ## VS Code Copilot tips
@@ -64,6 +65,6 @@ Pick from Copilot agent picker (VS 2026 18.4+) or `@staf-ui-automation`, `@staf-
 
 ## Copy-paste prompts
 
-Ready-made prompts: [README.md — AI-assisted automation](../../README.md#ai-assisted-automation-copy-paste-prompts)
+Ready-made prompts: [docs/getting-started — AI-assisted automation](../../docs/getting-started/README.md#ai-assisted-automation-copy-paste-prompts)
 
 Quick task entry: [QUICK_START.md](./QUICK_START.md)

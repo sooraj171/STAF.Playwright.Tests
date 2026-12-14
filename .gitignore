@@ -361,3 +361,7 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+
+# Local tracker credentials. Copy ado.local.example.json / jira.local.example.json and fill them locally.
+**/ado.local.json
+**/jira.local.json

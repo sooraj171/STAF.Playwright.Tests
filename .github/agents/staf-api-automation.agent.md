@@ -60,7 +60,7 @@ public async Task Api_GetPost_ReturnsOkAndBody()
 | Full API patterns | `AI/skills/api-testing.md` |
 | Test data | `AI/skills/test-data.md` |
 | Quick task entry | `AI/instructions/QUICK_START.md` |
-| Copy-paste prompts | `README.md` — AI-assisted automation section |
+| Copy-paste prompts | `docs/getting-started/README.md` — AI-assisted automation section |
 
 ## Before finishing
 

@@ -15,6 +15,7 @@
 | **Test data** | Runsettings, `testdata.json` | [staf-test-data/SKILL.md](./staf-test-data/SKILL.md) | [AI/skills/test-data.md](../../AI/skills/test-data.md) |
 | **DB testing** | DB validation helpers | [staf-db-testing/SKILL.md](./staf-db-testing/SKILL.md) | [AI/skills/db-testing.md](../../AI/skills/db-testing.md) |
 | **QA orchestrator** | PBI / work-item STLC | [staf-qa-orchestrator/SKILL.md](./staf-qa-orchestrator/SKILL.md) | [AI/skills/qa-orchestrator.md](../../AI/skills/qa-orchestrator.md) |
+| **ADO / Jira test case** | Work item → draft UI test | [staf-ado-testcase/SKILL.md](./staf-ado-testcase/SKILL.md) | [AI/skills/ado-testcase.md](../../AI/skills/ado-testcase.md) |
 | **AI instructions** | Generation + debugging playbook | [staf-ai-instructions/SKILL.md](./staf-ai-instructions/SKILL.md) | [AI/instructions/](../../AI/instructions/) |
 | **AI context** | Minimize tokens / `@` attachments | [staf-ai-context/SKILL.md](./staf-ai-context/SKILL.md) | [AI/instructions/ai-setup.md](../../AI/instructions/ai-setup.md) |
 
@@ -82,6 +83,10 @@ Starting a new task?
 │  └─→ staf-qa-orchestrator
 │      └─ Reports under QA/work-items/
 │
+├─ "Automate an Azure DevOps or Jira test case"
+│  └─→ staf-ado-testcase
+│      └─ Play the steps, then save under Tests/Draft/
+│
 └─ "Reduce context / pick @ files"
    └─→ staf-ai-context
 ```
@@ -140,7 +145,7 @@ dotnet build STAF.Playwright.Tests/STAF.Playwright.Tests.csproj
 
 - `.github/copilot-instructions.md` for Copilot
 - Custom agents: `.github/agents/staf-*.agent.md`
-- MCP: `.mcp.json` / `.cursor/mcp.json` / `.vscode/mcp.json` → Playwright C# + Azure DevOps under `MCPAgent/` ([README — Using MCP servers](../../README.md#using-mcp-servers))
+- MCP: `.mcp.json` / `.cursor/mcp.json` / `.vscode/mcp.json` → Playwright C# + Azure DevOps under `MCPAgent/` ([docs/getting-started — Using MCP servers](../../docs/getting-started/README.md#using-mcp-servers))
 
 ### VS Code
 
@@ -167,5 +172,5 @@ dotnet build STAF.Playwright.Tests/STAF.Playwright.Tests.csproj
 
 ---
 
-**Last Updated:** 2026-06-03  
+**Last Updated:** 2026-12-13  
 **Applies To:** Cursor, VS Code, Visual Studio

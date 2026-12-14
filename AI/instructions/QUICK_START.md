@@ -12,6 +12,7 @@ Get started in 5 minutes. Choose your platform and task.
 | **Create a page object** | 5 min | [Create Page Object](#create-page-object) |
 | **Create an API test** | 5 min | [Create API Test](#create-api-test) |
 | **Run PBI / work-item QA** | varies | [QA Orchestrator](#qa-orchestrator) |
+| **Automate an Azure DevOps or Jira test case** | varies | [AI/skills/ado-testcase.md](../skills/ado-testcase.md) — draft under `Tests/Draft/` |
 | **Pick editor setup** | 2 min | [Platform Setup](#platform-setup) |
 
 ---
@@ -123,7 +124,7 @@ For **PBI / User Story** end-to-end QA (not only one test):
 2. Cursor: use skill `staf-qa-orchestrator` or VS agent `@staf-qa-orchestrator`
 3. Outputs go to `QA/work-items/{Provider}-{Id}/01` … `07` markdown files
 
-Copy-paste prompt: [README.md — Work item / PBI](../../README.md#ai-assisted-automation-copy-paste-prompts)
+Copy-paste prompt: [docs/getting-started — Work item / PBI](../../docs/getting-started/README.md#ai-assisted-automation-copy-paste-prompts)
 
 ---
 
